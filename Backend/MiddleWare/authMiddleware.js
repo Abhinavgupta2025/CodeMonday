@@ -17,7 +17,7 @@ const authMiddleware = (requiredRole) => async (req, res, next) => {
             const isBlocked = await redisClient.exists(`token:${token}`);
             if (isBlocked) {
                 return res.status(401).json({
-                    message: "Token has been revoked please check",
+                    message: "Token has been revoked please check again",
                     success: false,
                 });
             }
