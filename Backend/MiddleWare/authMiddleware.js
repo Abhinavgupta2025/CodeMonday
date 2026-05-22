@@ -1,5 +1,5 @@
 const jwt = require('jsonwebtoken');
-const User = require('../Models/user.js');
+const User = require('../Models/user');
 const redisClient = require('../config/redis');
 
 const authMiddleware = (requiredRole) => async (req, res, next) => {
